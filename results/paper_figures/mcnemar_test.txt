@@ -1,0 +1,19 @@
+McNemar's Test (pairwise Rank-1, α=0.05)
+
+Model A                             Model B                                 chi2    p-value   sig
+-----------------------------------------------------------------------------------------------
+  FaceNet-VGG2                      FaceNet (CASIA)                     25.120     0.0000     *
+  FaceNet-VGG2                      AdaFace-R100                        21.157     0.0000     *
+  FaceNet-VGG2                      AdaFace-R50                         36.994     0.0000     *
+  FaceNet-VGG2                      MagFace-R100                      2065.420     0.0000     *
+  FaceNet-VGG2                      ElasticFace-R100                     4.069     0.0437     *
+  FaceNet (CASIA)                   AdaFace-R100                        98.570     0.0000     *
+  FaceNet (CASIA)                   AdaFace-R50                        114.564     0.0000     *
+  FaceNet (CASIA)                   MagFace-R100                      2020.899     0.0000     *
+  FaceNet (CASIA)                   ElasticFace-R100                    55.654     0.0000     *
+  AdaFace-R100                      AdaFace-R50                          5.959     0.0146     *
+  AdaFace-R100                      MagFace-R100                      2188.648     0.0000     *
+  AdaFace-R100                      ElasticFace-R100                    20.281     0.0000     *
+  AdaFace-R50                       MagFace-R100                      2231.126     0.0000     *
+  AdaFace-R50                       ElasticFace-R100                    33.720     0.0000     *
+  MagFace-R100                      ElasticFace-R100                  2122.805     0.0000     *

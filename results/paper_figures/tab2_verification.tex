@@ -1,0 +1,19 @@
+\begin{table}[!htbp]
+\centering
+\caption{Face Verification Metrics on IMSFD}
+\label{tab:verification}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccccc}
+\toprule
+Model & AUC & EER (\%) & $d'$ & TAR@0.0001\% & TAR@0.001\% & TAR@0.1\% & TAR@1\% & TAR@10\% \\
+\midrule
+  FaceNet-VGG2 & 0.8861 & 15.81 & 1.970 & -- & -- & 60.41 & 78.65 & 83.48 \\
+  FaceNet (CASIA) & 0.8465 & 18.24 & 1.423 & -- & -- & 42.05 & 73.44 & 80.83 \\
+  AdaFace-R100 & 0.8791 & 16.35 & 2.396 & -- & -- & 42.76 & 82.50 & 83.23 \\
+  AdaFace-R50 & 0.8710 & 17.16 & 2.210 & -- & -- & 73.57 & 80.70 & 82.66 \\
+  MagFace-R100 & 0.6504 & 40.66 & 0.661 & -- & -- & 19.96 & 24.52 & 35.83 \\
+  ElasticFace-R100 & 0.8790 & 16.49 & 2.354 & -- & -- & 69.45 & 81.87 & 83.22 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

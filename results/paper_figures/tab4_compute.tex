@@ -1,0 +1,17 @@
+\begin{table}[!htbp]
+\centering
+\caption{Computational cost of evaluated models. Params = total learnable parameters; FLOPs = floating-point operations for a single $112^2$ or $160^2$ input; Memory = GPU peak memory during inference (batch size 64); Speed = inference throughput.}
+\label{tab:compute}
+\begin{tabular}{lcccc}
+\toprule
+Model & Params (M) & FLOPs (G) & Memory (MB) & Speed (img/s) \\
+\midrule
+  FaceNet-VGG2 & 27.91 & 2.84 & 414 & 2531 \\
+  FaceNet (CASIA) & 28.91 & 2.84 & 417 & 2522 \\
+  AdaFace-R100 & 65.15 & 24.15 & 990 & 503 \\
+  AdaFace-R50 & 43.59 & 12.59 & 908 & 854 \\
+  MagFace-R100 & 65.16 & 24.18 & 942 & 538 \\
+  ElasticFace-R100 & 65.16 & 24.18 & 942 & 538 \\
+\bottomrule
+\end{tabular}
+\end{table}
